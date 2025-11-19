@@ -59,23 +59,27 @@ não tem.
 |Documentação inicial do projeto(TAP, levantamento de requisitos, excalidraw)|24/11/2025|
 |Prototipagem das telas|26/11/2025|
 |Construção do banco|28/11/2025|
-|Codifição do projeto(Back-end,Front-end e Banco de dados) |01/11/2025|
-|Publicação do portifólio |02/11/2025|
+|Codifição do projeto(Back-end, Front-end e Banco de dados) |09/12/2025|
+|Entrega do projeto |10/12/2025|
 
 ## Riscos
 |Risco| Probabilidade| Impacto| Ação de mitigação|
 |---|---|---|---|
-|Abandono do projeto |Baixa |Alto| Lembrar que vale nota|
-|Atraso |Alto |Alto| Verificar e manter sobre controle o tempo de cada etapa do projeto |
-|Problema da portabilidade |Baixa |Médio |Testa o a responsividade da página em diversos dispositivos|
+|Abandono do projeto |Baixa |Alto| Lembrando que, caso o projeto não seja entregue, a reprovação do segundo termo será garantida.|
+|Atraso |Alto |Alto| Verificar e manter sobre controle o tempo de cada etapa do projeto|
+|Responsividade |Baixa |Médio |Testa o a responsividade da página em diversos dispositivos|
+|Problemas com a equipe(colaboração, ausência, dificuldades com a realização da tarefa)|Alto |Alto| entrosamento da equipe, boa comunicação entre os integrantes e professores. |
+|Problemas na codificação |Alto |Alto| Revisão do código com todos o integrantes e se houver dúvida buscar validação com algum dos professores.|
 
 
 ## Fluxo de caixa
-|Pessoas| Cargos| Tempo| Custo total|
-|---|---|---|---|
-|1|Front-end Júnior|2 semanas|R$125,5|
+|Pessoas| Cargos| Tempo|
+|---|---|---
+|1|Front-end Júnior|2 semanas|
+|1|Back-end Júnior|2 semanas|
+|1|DBA Júnior|2 semanas|
 
-Reserva de contingencia: R$ 50,00.
+Reserva de contingencia: não tem.
 
 
 
