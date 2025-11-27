@@ -44,9 +44,12 @@ Entrosamento da equipe | Média
 ### líder Projeto:
 Breno Oliveira Assis Reis.
 ### Patrocinador:
-- Professores presentes no projeto:
-|---|---|---
-|Prof. Marcel|Prof. Celso|Prof. Leonid|Prof. Yuri|
+|Professores presentes no projeto|
+|---|
+|Prof. Marcel|
+|Prof. Celso|
+|Prof. Leonid|
+|Prof. Yuri|
 ### Stakeholders
 - Professores.
 ### Premissas:
